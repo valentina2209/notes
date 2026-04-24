@@ -1,0 +1,49 @@
+.note {
+  background-color: var(--tg-theme-secondary-bg-color, #f0f0f0);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.content {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--tg-theme-hint-color, #707070);
+  line-height: 1.4;
+}
+
+.date {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  color: var(--tg-theme-hint-color);
+  text-align: right;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: var(--tg-theme-destructive-text-color, #ff3b30);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+.deleteBtn:hover {
+  opacity: 0.7;
+}
